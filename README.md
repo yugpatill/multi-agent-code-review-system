@@ -165,7 +165,7 @@ The screenshots above show a review of a FastAPI authentication + calculations m
 ## 📁 Project Structure
 
 ```
-code_review_project/
+multi-agent-code-review-system/
 │
 ├── app.py                        # Streamlit entry point — UI, orchestration, session state
 ├── config.py                     # Pydantic settings (env vars, model config, limits)
@@ -215,8 +215,8 @@ code_review_project/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/your-username/code_review_project.git
-cd code_review_project
+git clone https://github.com/yugpatill/multi-agent-code-review-system.git
+cd multi-agent-code-review-system
 
 python3 -m venv .venv
 source .venv/bin/activate
