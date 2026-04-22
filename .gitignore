@@ -22,6 +22,8 @@ develop-eggs/
 .installed.cfg
 lib/
 lib64/
+.claude/
+
 
 # Virtual environments
 .venv/
